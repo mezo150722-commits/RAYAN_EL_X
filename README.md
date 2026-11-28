@@ -11,24 +11,26 @@
 لتثبيت الأداة، قم بنسخ وتنفيذ الأوامر التالية واحداً تلو الآخر:
 
 **1. تحديث الحزم وتثبيت المتطلبات الأساسية:**
-``bash
+```bash
 pkg update && pkg upgrade -y
 
-``bash
+```
+```bash
 pkg install python git -y
-
-``bash
+```
+```bash
 pkg install git
-
-``bash
+```
+```bash
 pkg install python
-
+```
 ```bash
 git clone https://github.com/mezo150722-commits/RAYAN_EL_X.git
-
+```
 ```bash
 cd RAYAN_EL_X
 ```bash
+```
 pip install requests
 ```bash
 python RAYAN_EL_X.py
