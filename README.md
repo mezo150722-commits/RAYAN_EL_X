@@ -13,4 +13,17 @@
 **1. تحديث الحزم وتثبيت المتطلبات الأساسية:**
 ```bash
 pkg update && pkg upgrade -y
+```bash
 pkg install python git -y
+```bash
+pkg install git
+```bash
+pkg install python
+```bash
+git clone https://github.com/mezo150722-commits/RAYAN_EL_X.git
+```bash
+cd RAYAN_EL_X
+```bash
+pip install requests
+```bash
+python RAYAN_EL_X.py
