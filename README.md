@@ -29,8 +29,9 @@ git clone https://github.com/mezo150722-commits/RAYAN_EL_X.git
 ```
 ```bash
 cd RAYAN_EL_X
-```bash
 ```
+```bash
 pip install requests
+```
 ```bash
 python RAYAN_EL_X.py
